@@ -4,6 +4,7 @@ Welcome to the skeleton wiki!
 
 1. télécharger le projet et le placer au même niveau que votre dossier css
 2. mettre a jour le vendor
+
   `composer install`
 
 3. installer bootstrap-sass
