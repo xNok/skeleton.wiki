@@ -22,3 +22,6 @@
 5. Autre
 
 # BEM
+
+1. Sous-éléments
+2. attribues
