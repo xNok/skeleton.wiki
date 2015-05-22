@@ -5,4 +5,4 @@
 
 # Développeur
 
-* Installation
+* [Installation](https://github.com/xNok/skeleton/wiki/Installation)
