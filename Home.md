@@ -4,12 +4,11 @@ Welcome to the skeleton wiki!
 
 1. télécharger le projet et le placer au même niveau que votre dossier css
 2. mettre a jour le vendor
-
- `composer install`
+  `composer install`
 
 3. installer bootstrap-sass
 
-`gem install bootstrap-sass`
+  `gem install bootstrap-sass`
 
 Il peut y avoir des erreurs classique avec ruby
 > ERROR:  Could not find a valid gem 'bootstrap-sass' (>= 0), here is why:
