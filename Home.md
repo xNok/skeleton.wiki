@@ -11,6 +11,8 @@ Welcome to the skeleton wiki!
 
   `gem install bootstrap-sass`
 
+***
+
 Il peut y avoir des erreurs classique avec ruby
 > ERROR:  Could not find a valid gem 'bootstrap-sass' (>= 0), here is why:
 Unable to download data from https://rubygems.org/ - SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed (https://api.rubygems.org/latest_specs.4.8.gz)
@@ -19,8 +21,8 @@ Il faut forcer la commande `gem install bootstrap-sass --source=http://rubygems.
 
 > ERROR:  While executing gem ... (Encoding::UndefinedConversionError)
     U+2019 to CP850 in conversion from UTF-16LE to UTF-8 to CP850
-***
 
 Il faut changer le mode d'encodage `chcp 1252`
+***
 
 4. lancer sass.bat
