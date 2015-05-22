@@ -22,3 +22,5 @@ Il faut forcer la commande `gem install bootstrap-sass --source=http://rubygems.
 ***
 
 Il faut changer le mode d'encodage `chcp 1252`
+
+4. lancer sass.bat
